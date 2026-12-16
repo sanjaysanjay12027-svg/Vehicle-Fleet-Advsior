@@ -1,0 +1,1 @@
+Return valid JSON. Schedule every coded-due vehicle exactly once Monday-Friday. The schedule row IDs and vehicle_ids list must exactly equal the supplied due IDs. Do not add or remove vehicles and do not diagnose mechanical faults.

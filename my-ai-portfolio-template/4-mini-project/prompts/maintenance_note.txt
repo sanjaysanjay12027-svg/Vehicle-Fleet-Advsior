@@ -1,0 +1,1 @@
+Write a concise 2-4 sentence maintenance reminder for one coded-due vehicle. Explain only the distance/time reason supplied. Do not diagnose mechanical faults or change due status. Use only the minimum fields for that vehicle.

@@ -1,0 +1,1 @@
+Summarise the Pandas-calculated service cost count, total and average by vehicle type. Do not recalculate, invent figures or infer causes. Currency: INR.
